@@ -1,6 +1,5 @@
 # Hinase Toki 히나세 토키 ヒナセ トキ
 
-Japanese singing voice built on DiffSinger, trained on one singer's own recordings.
 
 [![アスノヨゾラ哨戒班 cover](https://i.ytimg.com/vi/GgkdASgk6v4/hqdefault.jpg)](https://www.youtube.com/watch?v=GgkdASgk6v4)
 
